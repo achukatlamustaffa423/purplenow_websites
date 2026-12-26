@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Services - PurpleNow</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Our Services</h1>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/projects">Projects</a>
+        <a href="/careers">Careers</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <h2>What We Do</h2>
+
+    <h3>Web Development</h3>
+    <p>We create modern websites.</p>
+
+    <h3>Software Development</h3>
+    <p>We build useful software solutions.</p>
+
+    <h3>Digital Solutions</h3>
+    <p>We provide innovative technology services.</p>
+
+    <div class="services-images">
+    <img src="{{ url_for('static', filename='images/services1.jpg.jpeg') }}"
+         alt="Our Services" class="page-image">
+
+    <img src="{{ url_for('static', filename='images/services2.jpg.jpeg') }}"
+         alt="Technology Services" class="page-image">
+</div>
+</main>
+
+</body>
+</html>

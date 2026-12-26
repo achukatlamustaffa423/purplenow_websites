@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Projects - PurpleNow</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Our Projects</h1>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/projects">Projects</a>
+        <a href="/careers">Careers</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Our Latest Work</h2>
+
+    <h3>Web Development</h3>
+    <p>Modern and responsive websites.</p>
+   <img src="{{ url_for('static', filename='images/web1.png.jpeg') }}" class="project-image" alt="Web Development">
+<img src="{{ url_for('static', filename='images/web2.png.jpeg') }}" alt="Web Development">
+
+    <h3>Business Applications</h3>
+    <p>Smart solutions for businesses.</p>
+
+    <h3>Embedded Systems Projects</h3>
+
+<img src="{{ url_for('static', filename='images/embedded1.png.jpeg') }}" alt="Embedded Project">
+<img src="{{ url_for('static', filename='images/embedded2.png.jpeg') }}" alt="Embedded Project">
+
+<ul>
+    <li>IoT Projects</li>
+    <li>Arduino & Robotics</li>
+    <li>Sensors & Actuators</li>
+    <li>Microcontroller Projects</li>
+</ul>
+<h3>Digital Platforms</h3>
+<p>Creative digital experiences.</p>
+
+</main>
+
+</body>
+</html>

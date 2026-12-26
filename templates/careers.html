@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Careers - PurpleNow</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Careers at PurpleNow</h1>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/projects">Projects</a>
+        <a href="/careers">Careers</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Join Our Team</h2>
+
+    <h3>Web Developer</h3>
+    <p>Work with modern web technologies.</p>
+
+    <h3>Python Developer</h3>
+    <p>Build powerful software applications.</p>
+
+    <h3>UI/UX Designer</h3>
+    <p>Create beautiful user experiences.</p>
+    <div class="career-images">
+    <div class="career-images">
+    <img src="{{ url_for('static', filename='images/career1.png.jpeg') }}" alt="Career 1">
+
+    <img src="{{ url_for('static', filename='images/career2.png.jpeg') }}" alt="Career 2">
+</div>
+</main>
+
+</body>
+</html>

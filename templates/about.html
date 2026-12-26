@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us - PurpleNow</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>About PurpleNow</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/projects">Projects</a>
+        <a href="/careers">Careers</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Who We Are</h2>
+    <p>PurpleNow is a digital solutions company.</p>
+    <p>We provide innovative technology services.</p>
+</main>
+    <h2>Who We Are</h2>
+    <p>PurpleNow is a digital solutions company.</p>
+    <p>We provide innovative technology services.</p>
+
+    
+      <div class="about-images">
+    <img src="{{ url_for('static', filename='images/about1png.jpeg') }}"
+         alt="About PurpleNow" class="page-image">
+
+    <img src="{{ url_for('static',filename='images/about2png.jpeg') }}"
+         alt="PurpleNow Team" class="page-image">
+
+         <img src="{{ url_for('static', filename='images/about2.png.jpeg') }}"
+     alt="PurpleNow Team"
+     class="page-image">
+</div>
+
+</main>
+
+</body>
+</html>

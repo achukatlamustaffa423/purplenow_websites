@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PurpleNow Website</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>Purplenow Technologies Pvt Ltd</h1>
+        <p>Innovating Today, Transforming Tomorrow</p>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/services">Services</a>
+            <a href="/projects">Projects</a>
+            <a href="/careers">Careers</a>
+            <a href="/contact">Contact</a>
+        </nav>
+    </header>
+
+        <main>
+
+    <section class="hero">
+        <h2>Welcome to PurpleNow Technologies Pvt Ltd</h2>
+        <div class="home-images">
+
+    <div class="home-image-one">
+        <img src="{{ url_for('static', filename='images/home1.png.jpeg') }}"
+             alt="PurpleNow Technology">
+    </div>
+
+    <div class="home-image-two">
+        <img src="{{ url_for('static', filename='images/home2.png.jpeg') }}"
+             alt="PurpleNow Solutions">
+    </div>
+
+</div>
+
+        <p>
+            We are a technology-driven company
+            providing innovative digital solutions
+            to help businesses grow.
+        </p>
+
+        <button>Explore Our Services</button>
+    </section>
+
+    <section class="about-preview">
+        <h2>Who We Are</h2>
+
+        <p>
+            PurpleNow Technologies is committed to
+            delivering modern web development,
+            software solutions and digital services.
+            Our goal is to help businesses achieve
+            success through technology.
+        </p>
+    </section>
+
+    <section class="why-us">
+        <h2>Why Choose Us?</h2>
+
+        <p>Creative Ideas | Quality Work | Modern Technology</p>
+    </section>
+</main>
+    
+</body>
+</html>
